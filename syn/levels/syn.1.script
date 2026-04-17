@@ -1,0 +1,19 @@
+[Metadata]
+Name: First Day On The Job
+
+[Legend]
+# = Wall
+@ = Player
+$ = Box
+. = Target
+* = BoxOnTarget
+  = Empty
+
+[Map]
+#####
+#@$.#
+#####
+
+[Rules]
+Player bumps Box:
+  push Box

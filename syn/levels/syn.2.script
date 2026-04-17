@@ -1,0 +1,23 @@
+[Metadata]
+Name: The Box Room
+
+[Legend]
+# = Wall
+@ = Player
+$ = Box
+. = Target
+* = BoxOnTarget
+  = Empty
+
+[Map]
+########
+#      #
+#  $   #
+#  @ . #
+#  $   #
+#      #
+########
+
+[Rules]
+Player bumps Box:
+  push Box
